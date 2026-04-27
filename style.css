@@ -1,0 +1,301 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1920x800'); /* Fon rasmi uchun */
+    background-size: cover;
+    color: white;
+    padding: 20px 10%;
+    height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-top {
+    background: #ff5722;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    height: 80%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.btn-main {
+    background: #ff5722;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.advantages {
+    text-align: center;
+    padding: 80px 10%;
+    background: white;
+}
+
+.sub-title {
+    color: #ff5722;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.advantage-cards {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+
+.form-section {
+    padding: 80px 10%;
+    text-align: center;
+    background: #fff;
+}
+
+.main-form {
+    max-width: 400px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.main-form input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.btn-submit {
+    background: #ff5722;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+.special-offer {
+    background: url('image.png') center/cover;
+    padding: 80px 10%;
+    color: white;
+}
+
+.offer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.offer-form-box {
+    background: white;
+    padding: 30px;
+    color: #333;
+    border-radius: 8px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+footer {
+    padding: 40px 10%;
+    text-align: center;
+    background: #f1f1f1;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #666;
+}
+/* About Company & Circles */
+.about-company {
+    padding: 100px 10%;
+    background-color: #fff;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.about-images {
+    flex: 1;
+    position: relative;
+    height: 400px;
+}
+
+.circle-img {
+    border-radius: 50%;
+    overflow: hidden;
+    position: absolute;
+    border: 5px solid #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.circle-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.circle-img.large {
+    width: 300px;
+    height: 300px;
+    right: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.circle-img.small {
+    width: 220px;
+    height: 220px;
+    left: 50px;
+    bottom: 0;
+    z-index: 2;
+}
+
+
+.expert-profile {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://via.placeholder.com/1920x600'); /* Mutaxassis rasmi uchun */
+    background-size: cover;
+    background-position: center;
+    padding: 120px 10%;
+    color: white;
+}
+
+.expert-content {
+    max-width: 600px;
+}
+
+.expert-content h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.main-footer {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #fdfaf5;
+}
+
+.social-links {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.soc-icon {
+    width: 40px;
+    height: 40px;
+    background: #e57e6a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-nav {
+    margin-bottom: 20px;
+}
+
+.footer-nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.copy {
+    color: #999;
+    font-size: 12px;
+    margin-top: 20px;
+}
